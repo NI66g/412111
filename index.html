@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>你的名字 — 個人履歷</title>
+  <meta name="description" content="溫暖簡約的個人履歷與自我介紹網站">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,400&family=Noto+Sans+TC:wght@300;400;500;600&family=Noto+Serif+TC:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="page-wrapper">
+    <!-- Top Navigation -->
+    <header class="site-header">
+      <a href="#top" class="brand">你的名字</a>
+      <nav class="site-nav" aria-label="主導覽">
+        <a href="#about">關於我</a>
+        <a href="#experience">經歷</a>
+        <a href="#education">學歷</a>
+        <a href="#skills">專長</a>
+        <a href="#contact">聯絡</a>
+      </nav>
+    </header>
+
+    <main id="top" class="resume-container">
+      <!-- Hero / Intro -->
+      <section class="hero reveal">
+        <div class="hero-content">
+          <p class="eyebrow">Curriculum Vitae</p>
+          <h1 class="hero-name">你的名字</h1>
+          <p class="hero-subtitle">你的英文名字 · 職稱 / 專業領域 · 居住城市</p>
+          <p class="hero-summary">
+            用一兩句溫暖而清晰的文字介紹自己——你熱愛什麼、擅長解決什麼問題，以及目前正在尋找或專注的方向。
+          </p>
+          <div class="hero-actions no-print">
+            <a href="#contact" class="btn btn-primary">與我聯絡</a>
+            <button type="button" class="btn btn-secondary" id="print-btn">列印 / 存為 PDF</button>
+          </div>
+        </div>
+        <div class="hero-meta">
+          <dl>
+            <div>
+              <dt>所在地</dt>
+              <dd>台北，台灣</dd>
+            </div>
+            <div>
+              <dt>Email</dt>
+              <dd>
+                <a href="mailto:hello@example.com">hello@example.com</a>
+              </dd>
+            </div>
+            <div>
+              <dt>狀態</dt>
+              <dd>開放合作與交流</dd>
+            </div>
+          </dl>
+        </div>
+      </section>
+
+      <hr class="divider">
+
+      <!-- About Me -->
+      <section id="about" class="resume-section reveal">
+        <div class="section-label">
+          <span class="section-num">01</span>
+          <h2>關於我</h2>
+        </div>
+        <div class="section-body prose">
+          <p>
+            你好，我是<strong>你的名字</strong>。這裡可以寫一段更完整的自我介紹，分享你的成長背景、工作態度或個人特質。溫暖柔和的排版適合讓人靜下心來閱讀你的故事。
+          </p>
+          <p>
+            你可以在這段補充過去最令你印象深刻的學習或合作經驗，或是平時的興趣與生活哲學。保持每段三到四行，閱讀起來會最舒服。
+          </p>
+        </div>
+      </section>
+
+      <hr class="divider">
+
+      <!-- Experience -->
+      <section id="experience" class="resume-section reveal">
+        <div class="section-label">
+          <span class="section-num">02</span>
+          <h2>經歷</h2>
+        </div>
+        <div class="section-body">
+          <article class="entry">
+            <div class="entry-header">
+              <div>
+                <h3 class="entry-title">職位名稱</h3>
+                <p class="entry-org">公司或組織名稱 · 台北</p>
+              </div>
+              <span class="entry-date">2024 — 至今</span>
+            </div>
+            <p class="entry-desc">
+              簡要說明你在這個角色中負責的核心任務、合作對象以及帶來的成果。
+            </p>
+            <ul class="entry-list">
+              <li>描述一項具體成就或專案，盡量以清晰的事實或數字呈現。</li>
+              <li>記錄你優化的流程、解決的問題，或跨團隊協作的經驗。</li>
+            </ul>
+          </article>
+
+          <article class="entry">
+            <div class="entry-header">
+              <div>
+                <h3 class="entry-title">前一項職位或實習</h3>
+                <p class="entry-org">公司、社團或專案名稱</p>
+              </div>
+              <span class="entry-date">2022 — 2024</span>
+            </div>
+            <p class="entry-desc">
+              簡述這段經歷如何累積你的專業基礎與思考方式。
+            </p>
+            <ul class="entry-list">
+              <li>列舉一到兩項具代表性的貢獻或學習成果。</li>
+            </ul>
+          </article>
+        </div>
+      </section>
+
+      <hr class="divider">
+
+      <!-- Education -->
+      <section id="education" class="resume-section reveal">
+        <div class="section-label">
+          <span class="section-num">03</span>
+          <h2>學歷</h2>
+        </div>
+        <div class="section-body">
+          <article class="entry">
+            <div class="entry-header">
+              <div>
+                <h3 class="entry-title">學校名稱</h3>
+                <p class="entry-org">系所 / 學位</p>
+              </div>
+              <span class="entry-date">2018 — 2022</span>
+            </div>
+            <p class="entry-desc">
+              可填寫主修方向、畢業專題、獎學金或重要課外活動。
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <hr class="divider">
+
+      <!-- Skills -->
+      <section id="skills" class="resume-section reveal">
+        <div class="section-label">
+          <span class="section-num">04</span>
+          <h2>專長與語言</h2>
+        </div>
+        <div class="section-body skills-grid">
+          <div class="skill-group">
+            <h3>專業能力</h3>
+            <p>專案企劃、視覺設計、內容撰寫、資料整理</p>
+          </div>
+          <div class="skill-group">
+            <h3>常用工具</h3>
+            <p>Figma、Notion、Excel、HTML / CSS、Git</p>
+          </div>
+          <div class="skill-group">
+            <h3>語言</h3>
+            <p>中文（母語）、英文（日常與工作溝通）</p>
+          </div>
+        </div>
+      </section>
+
+      <hr class="divider">
+
+      <!-- Contact -->
+      <section id="contact" class="resume-section reveal">
+        <div class="section-label">
+          <span class="section-num">05</span>
+          <h2>聯絡方式</h2>
+        </div>
+        <div class="section-body">
+          <p class="contact-lead">
+            如果你想交流合作、聊聊想法，或只是想打聲招呼，隨時歡迎寄信給我。
+          </p>
+          <div class="contact-row">
+            <a href="mailto:hello@example.com" class="contact-email" id="email-link">hello@example.com</a>
+            <button type="button" class="btn-text no-print" id="copy-email-btn" data-email="hello@example.com">
+              複製信箱
+            </button>
+          </div>
+          <div class="social-links no-print">
+            <a href="https://github.com/your-username" target="_blank" rel="noopener noreferrer">GitHub</a>
+            <span class="dot" aria-hidden="true">·</span>
+            <a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>© <span id="year"></span> 你的名字. Built with simplicity.</p>
+    </footer>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="script.js"></script>
+</body>
+</html>
